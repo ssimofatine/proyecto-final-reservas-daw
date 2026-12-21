@@ -5,5 +5,5 @@
  * @returns {number} Importe total.
  */
 export function total(plazas, precio) {
-  return plazas * precio;
+  return plazas + precio;
 }
